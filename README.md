@@ -1,1 +1,1 @@
-TAGS: Calc, Game
+TAGS: main (Calc), Game
